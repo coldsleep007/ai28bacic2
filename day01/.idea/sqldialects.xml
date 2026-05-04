@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/01-SQL通用语法.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/02-DDL语法.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/03-单表查询.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/05-简单查询.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/06-作业.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/07-多表查询.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/08-省自查询.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/09_窗口函数介绍.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/10-对表查询自关联.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/11-mysql函数.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/12-测试题.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/sql_day01/areas.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../ai28bacic3/SQLProject/乐购商城项目/需求.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../../黑马AI/01_数据分析和mysql基础/day06_MySQL多表查询/05-资料/areas.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../../黑马AI/01_数据分析和mysql基础/day06_MySQL多表查询/05-资料/sales.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../../黑马AI/01_数据分析和mysql基础/day06_MySQL多表查询/05-资料/students.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../../黑马AI/01_数据分析和mysql基础/day07_MySQL函数/03-代码/gzai4_sql/sql_day04/01-数值函数.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../../黑马AI/01_数据分析和mysql基础/day07_MySQL函数/03-代码/gzai4_sql/sql_day04/02-字符串函数.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../../黑马AI/01_数据分析和mysql基础/day07_MySQL函数/03-代码/gzai4_sql/sql_day04/03-时间日期函数.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/../../../黑马AI/01_数据分析和mysql基础/day07_MySQL函数/03-代码/gzai4_sql/sql_day04/04-条件判断语句.sql" dialect="MySQL" />
+  </component>
+</project>
